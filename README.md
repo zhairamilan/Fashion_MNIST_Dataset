@@ -1,5 +1,9 @@
 # Fashion_MNIST_Dataset
 Laboratory Work 1 | Image Classification
+---
+# Google Colab Link: https://colab.research.google.com/drive/1LDj8zQV93VTckr3VV5Bi14Z7iVx9cNBQ
+# Google Drive Link: https://drive.google.com/drive/folders/12pgOShZzPeq0rHbwKwQHVl1PoUpDyRti?usp=drive_link
+# Github Repo Link: https://github.com/zhairamilan/Fashion_MNIST_Dataset
 
 ## ML Framework: TensorFlow (Keras API)
 Execution Environment: Google Colab
